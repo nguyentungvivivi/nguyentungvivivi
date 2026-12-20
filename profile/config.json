@@ -1,0 +1,263 @@
+{
+  "username": "nguyentungvivivi",
+  "name": "TUNG",
+  "fullName": "Tùng Nguyễn Hữu",
+  "role": "Full stack developer building fast web tools & edge apps",
+  "location": "Vietnam",
+  "photo": "profile/photo.png",
+  "photoCrop": {
+    "mode": "auto",
+    "threshold": 0.92,
+    "alphaThreshold": 24,
+    "padding": 0.04
+  },
+  "about": [
+    {
+      "message": "feat(profile): rebuild GitHub README as animated square SVG cards",
+      "date": "2026-12"
+    },
+    {
+      "message": "chore(learn): exploring Cloudflare Workers, D1 and edge caching",
+      "date": "2026-12"
+    },
+    {
+      "message": "feat(ship): launched SnapVid v2.0 multi-platform video downloader",
+      "date": "2026-11"
+    },
+    {
+      "message": "init: joined GitHub and started shipping open-source tools",
+      "date": "2026-05"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "React", "icon": "react" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Workers", "icon": "cloudflareworkers" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "FFmpeg", "icon": "ffmpeg" },
+    { "name": "Safari", "icon": "safari" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "snapvideo",
+      "url": "https://github.com/nguyentungvivivi/snapvideo",
+      "description": "Fast multi-platform video and audio downloader powered by Cloudflare Workers, D1 and FastAPI.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["Cloudflare", "FastAPI", "Docker"]
+    },
+    {
+      "name": "ytb-adblock-ios",
+      "url": "https://github.com/nguyentungvivivi/ytb-adblock-ios",
+      "description": "Free iOS YouTube ad-blocking setup with Safari userscript and custom Cloudflare DoH DNS profile.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["iOS", "DNS", "Userscript"]
+    },
+    {
+      "name": "nguyentungvivivi",
+      "url": "https://github.com/nguyentungvivivi/nguyentungvivivi",
+      "description": "Animated square-grid SVG profile cards rendered with Node.js, sharp, simple-icons and subset-font.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["SVG", "Node.js", "Actions"]
+    },
+    {
+      "name": "next-project",
+      "url": "https://github.com/nguyentungvivivi?tab=repositories",
+      "description": "Your next project slot — edit profile/config.json to feature another repository here.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["WIP", "Replace me"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@nguyentungvivivi",
+      "url": "https://instagram.com/nguyentungvivivi",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@nguyentungvivivi",
+      "url": "https://github.com/nguyentungvivivi",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "nguyentungvivivi",
+      "url": "https://linkedin.com/in/nguyentungvivivi",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "you@example.com",
+      "url": "mailto:you@example.com",
+      "icon": "email"
+    }
+  ],
+  "activeTheme": "red",
+  "themes": {
+    "red": {
+      "label": "Red",
+      "light": {
+        "card": "#FBF3EC",
+        "border": "#EAD3CC",
+        "text": "#1E0B0C",
+        "secondary": "#7A5E5A",
+        "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+        "portrait": ["#FADCD6", "#F7C2BA", "#F39A91", "#EC6B63", "#E1141A", "#B00D13", "#6E080C"],
+        "gridMuted": ["#F5DDD6", "#F3C8C0"],
+        "shimmer": "#FF7B7F",
+        "languages": ["#E1141A", "#9A0B10", "#F08A80", "#C43A34", "#7A5E5A", "#F7C6BF", "#B89A95"]
+      },
+      "dark": {
+        "card": "#140A0B",
+        "border": "#2E1A1C",
+        "text": "#FBF3EC",
+        "secondary": "#A98F8B",
+        "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+        "portrait": ["#3A090C", "#5A0D12", "#841016", "#B41319", "#E1141A", "#F44A50", "#FF8A8E"],
+        "gridMuted": ["#321415", "#44161A"],
+        "shimmer": "#FFD5D7",
+        "languages": ["#FF5A5E", "#E1141A", "#F49D8E", "#C4282E", "#9A3A3E", "#7E5456", "#C9B1AE"]
+      }
+    },
+    "blue": {
+      "label": "Blue",
+      "light": {
+        "card": "#F2F6FC",
+        "border": "#CEDBEF",
+        "text": "#0B1628",
+        "secondary": "#536580",
+        "squares": ["#DFE8F5", "#B8D0F7", "#74A4F2", "#2563EB", "#173EA6"],
+        "portrait": ["#DCE8FA", "#B8D1F8", "#8AB4F5", "#568EF0", "#2563EB", "#1D4ED8", "#112D78"],
+        "gridMuted": ["#E4ECF7", "#CDDDF5"],
+        "shimmer": "#93C5FD",
+        "languages": ["#2563EB", "#173EA6", "#60A5FA", "#3B82F6", "#536580", "#93C5FD", "#8FA3BF"]
+      },
+      "dark": {
+        "card": "#090F1A",
+        "border": "#1B2840",
+        "text": "#F2F6FC",
+        "secondary": "#8FA3BF",
+        "squares": ["#121D30", "#16356B", "#1E4F9E", "#2563EB", "#60A5FA"],
+        "portrait": ["#0F2142", "#16356B", "#1D4C96", "#2360C9", "#2563EB", "#4F8EF7", "#93C5FD"],
+        "gridMuted": ["#14233C", "#1B3054"],
+        "shimmer": "#DBEAFE",
+        "languages": ["#60A5FA", "#2563EB", "#93C5FD", "#3B82F6", "#4A6FA5", "#5E7A9E", "#B2C4DC"]
+      }
+    },
+    "green": {
+      "label": "Green",
+      "light": {
+        "card": "#F3FAF5",
+        "border": "#CEE6D5",
+        "text": "#0A1E12",
+        "secondary": "#4E6E59",
+        "squares": ["#E0EFE5", "#AEE0BE", "#5EC982", "#16A34A", "#0F6B32"],
+        "portrait": ["#D8F1DF", "#B2E3C1", "#7FD298", "#42BA6A", "#16A34A", "#12803B", "#0A4B23"],
+        "gridMuted": ["#E5F2E9", "#CBE6D4"],
+        "shimmer": "#86EFAC",
+        "languages": ["#16A34A", "#0F6B32", "#4ADE80", "#22C55E", "#4E6E59", "#86EFAC", "#8EAFA0"]
+      },
+      "dark": {
+        "card": "#08120C",
+        "border": "#1A3022",
+        "text": "#F3FAF5",
+        "secondary": "#8BA895",
+        "squares": ["#102418", "#124225", "#146B37", "#16A34A", "#4ADE80"],
+        "portrait": ["#0D2A19", "#124225", "#156334", "#158641", "#16A34A", "#3CCB71", "#86EFAC"],
+        "gridMuted": ["#112B1B", "#173C25"],
+        "shimmer": "#DCFCE7",
+        "languages": ["#4ADE80", "#16A34A", "#86EFAC", "#22C55E", "#3A7D56", "#568068", "#A7C8B3"]
+      }
+    },
+    "purple": {
+      "label": "Purple",
+      "light": {
+        "card": "#F7F3FC",
+        "border": "#DDD0EE",
+        "text": "#170C26",
+        "secondary": "#67577D",
+        "squares": ["#E9E0F5", "#D1BBF2", "#A782EA", "#7C3AED", "#4C1D95"],
+        "portrait": ["#EAE0FA", "#D3BFFA", "#B696F2", "#976AEF", "#7C3AED", "#5B21B6", "#371072"],
+        "gridMuted": ["#EDE6F7", "#DECFF5"],
+        "shimmer": "#C4B5FD",
+        "languages": ["#7C3AED", "#4C1D95", "#A78BFA", "#8B5CF6", "#67577D", "#C4B5FD", "#A698B8"]
+      },
+      "dark": {
+        "card": "#0F0918",
+        "border": "#261B3B",
+        "text": "#F7F3FC",
+        "secondary": "#A596BD",
+        "squares": ["#1C122E", "#371B66", "#5728A8", "#7C3AED", "#A78BFA"],
+        "portrait": ["#231142", "#371B66", "#512699", "#6931CC", "#7C3AED", "#9B6DF5", "#C4B5FD"],
+        "gridMuted": ["#221539", "#301D52"],
+        "shimmer": "#EDE9FE",
+        "languages": ["#A78BFA", "#7C3AED", "#C4B5FD", "#8B5CF6", "#6B5299", "#746294", "#BEB2D4"]
+      }
+    },
+    "amber": {
+      "label": "Amber",
+      "light": {
+        "card": "#FCF7EE",
+        "border": "#EBDCC0",
+        "text": "#211607",
+        "secondary": "#7A6648",
+        "squares": ["#F2E7D3", "#F7D59C", "#F2B04B", "#D97706", "#92400E"],
+        "portrait": ["#FAEBCE", "#F7DAA4", "#F4C26B", "#EA9B25", "#D97706", "#B45309", "#713108"],
+        "gridMuted": ["#F4EBDC", "#F2E0BE"],
+        "shimmer": "#FCD34D",
+        "languages": ["#D97706", "#92400E", "#FBBF24", "#EA580C", "#7A6648", "#FDE68A", "#B5A388"]
+      },
+      "dark": {
+        "card": "#140E07",
+        "border": "#302313",
+        "text": "#FCF7EE",
+        "secondary": "#B5A184",
+        "squares": ["#241A0E", "#523209", "#8F5208", "#D97706", "#FBBF24"],
+        "portrait": ["#332009", "#523209", "#7E4A08", "#B36307", "#D97706", "#F09B24", "#FCD34D"],
+        "gridMuted": ["#2B1F10", "#3D2B13"],
+        "shimmer": "#FEF3C7",
+        "languages": ["#FBBF24", "#D97706", "#FCD34D", "#F59E0B", "#9A6F3A", "#8A6F4A", "#CFC0A8"]
+      }
+    },
+    "pink": {
+      "label": "Pink",
+      "light": {
+        "card": "#FCF3F7",
+        "border": "#ECCEDB",
+        "text": "#240A15",
+        "secondary": "#7A5566",
+        "squares": ["#F2DFE8", "#F5B8D4", "#ED74AB", "#DB2777", "#9D174D"],
+        "portrait": ["#FADCE9", "#F7BDD7", "#F290BC", "#E85698", "#DB2777", "#B01A5C", "#6E0F39"],
+        "gridMuted": ["#F5E3EC", "#F2CBE0"],
+        "shimmer": "#F9A8D4",
+        "languages": ["#DB2777", "#9D174D", "#F472B6", "#EC4899", "#7A5566", "#FBCFE8", "#B594A3"]
+      },
+      "dark": {
+        "card": "#16080F",
+        "border": "#331626",
+        "text": "#FCF3F7",
+        "secondary": "#B593A3",
+        "squares": ["#26101B", "#591334", "#961C54", "#DB2777", "#F472B6"],
+        "portrait": ["#380C22", "#591334", "#84194A", "#B42162", "#DB2777", "#EC559B", "#F9A8D4"],
+        "gridMuted": ["#2E1321", "#42192E"],
+        "shimmer": "#FCE7F3",
+        "languages": ["#F472B6", "#DB2777", "#F9A8D4", "#EC4899", "#9A4A70", "#85526B", "#D1B2C1"]
+      }
+    }
+  }
+}
